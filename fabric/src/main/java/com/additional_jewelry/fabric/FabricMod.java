@@ -27,6 +27,9 @@ public final class FabricMod implements ModInitializer {
         registerBuiltinResourcePack();
 
         ItemGroupEvents.modifyEntriesEvent(Group.ADDITIONAL_JEWELRY_KEY).register((content) -> {
+            for (var entry : AdditionalGems.all) {
+                content.add(entry.item());
+            }
             for (var entry : AdditionalJewelryItems.all) {
                 if (entry.item() != null) {
                     content.add(entry.item());

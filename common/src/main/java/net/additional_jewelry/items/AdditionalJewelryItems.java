@@ -481,7 +481,7 @@ public class AdditionalJewelryItems {
                                         modifier.value,
                                         modifier.operation), AttributeModifierSlot.ANY);
                     } else {
-                        System.err.println("Failed to resolve EntityAttribute with id: " + modifier.id);
+                        AdditionalJewelry.LOGGER.error("Unknown attribute '{}' in the item config of {}", modifier.id, entry.id());
                     }
                 }
                 var settings = new Item.Settings()

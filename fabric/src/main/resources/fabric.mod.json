@@ -2,13 +2,15 @@
 	"schemaVersion": 1,
 	"id": "additional_rpg_jewelry",
 	"version": "${version}",
-	"name": "Additional RPG Jewelry",
-	"description": "Add-On for the Jewelry Mod, adding jewelry for the More RPG Classes Series.",
+	"name": "Additional Jewelry",
+	"description": "Add-On for the Jewelry Mod, adding new jewelry for the RPG classes.",
 	"authors": [
 		"Fichte"
 	],
 	"contact": {
-		"sources": "https://github.com/ProfessorFichte"
+		"homepage": "https://modrinth.com/mod/additional-rpg-jewelry",
+		"sources": "https://github.com/ProfessorFichte/Additional-RPG-Jewelry",
+		"issues": "https://github.com/ProfessorFichte/Additional-RPG-Jewelry/issues"
 	},
 	"license": "ARR",
 	"icon": "assets/additional_rpg_jewelry/icon.png",
@@ -42,7 +44,10 @@
 	"custom": {
 		"modmenu": {
 			"links": {
-				"modmenu.discord": "https://discord.gg/AShKd5XrTu"
+				"modmenu.discord": "https://discord.gg/AShKd5XrTu",
+				"modmenu.kofi": "https://ko-fi.com/fichteee",
+				"modmenu.modrinth": "https://modrinth.com/mod/additional-rpg-jewelry",
+				"modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/additional-rpg-jewelry"
 			}
 		}
 	}

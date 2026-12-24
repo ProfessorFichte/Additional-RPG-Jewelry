@@ -1,17 +1,18 @@
 modLoader = "javafml"
 loaderVersion = "[4,)"
-#issueTrackerURL = ""
+issueTrackerURL = "https://github.com/ProfessorFichte/Additional-RPG-Jewelry/issues"
 license = "ARR"
 
 [[mods]]
 modId = "additional_rpg_jewelry"
 version = "${version}"
 displayName = "Additional Jewelry"
+displayURL = "https://modrinth.com/mod/additional-rpg-jewelry"
 authors = "Fichte"
 description = '''
-Add-On for the Jewelry Mod, adding jewelry for the More RPG Classes Series.
+Add-On for the Jewelry Mod, adding new jewelry for the RPG classes.
 '''
-#logoFile = ""
+logoFile = "assets/additional_rpg_jewelry/icon.png"
 
 [[dependencies.additional_rpg_jewelry]]
 modId = "neoforge"
@@ -31,7 +32,7 @@ side = "BOTH"
 modId = "spell_engine"
 type = "required"
 versionRange = "[${spell_engine_version},)"
-ordering = "BEFORE"
+ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.additional_rpg_jewelry]]
@@ -45,7 +46,7 @@ side = "BOTH"
 modId = "jewelry"
 type = "required"
 versionRange = "[${jewelry_version},)"
-ordering = "BEFORE"
+ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.additional_rpg_jewelry]]
