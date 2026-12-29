@@ -171,7 +171,6 @@ public class AdditionalJewelryItems {
     private static final float lifesteal_multiplier = 0.05F;
 
 
-    //CUSTOM_JEWELRY
     public static Entry driptstone_necklace = add(Identifier.of(MOD_ID, "dripstone_necklace"), new ItemConfig.Item(
             List.of(
                     new ItemConfig.AttributeModifier(GENERIC_MAX_HEALTH, 2, EntityAttributeModifier.Operation.ADD_VALUE),
@@ -183,7 +182,6 @@ public class AdditionalJewelryItems {
                     new ItemConfig.AttributeModifier(DAMAGE_REFLECT, 0.1F, EntityAttributeModifier.Operation.ADD_MULTIPLIED_BASE))
     )).setTier(1).name("Cactus Ring");
 
-    //UNCOMMON
     public static Entry aquamarine_ring = add(Identifier.of(MOD_ID, "aquamarine_ring"), Rarity.UNCOMMON, new ItemConfig.Item(
             List.of(
                     new ItemConfig.AttributeModifier(MoreSpellSchools.AIR.id, tier_1_bonus),
@@ -232,7 +230,6 @@ public class AdditionalJewelryItems {
             )
     )).setTier(2).name("Viking Rune Necklace");
 
-    //NETHERITE_VERSIONS
     public static Entry netherite_aquamarine_ring = add(Identifier.of(MOD_ID, "netherite_aquamarine_ring"), Rarity.UNCOMMON, new ItemConfig.Item(
             List.of(
                     new ItemConfig.AttributeModifier(MoreSpellSchools.AIR.id, tier_2_bonus),
@@ -282,7 +279,6 @@ public class AdditionalJewelryItems {
     )).setTier(3).name("Netherite Rune Viking Necklace");
 
 
-    //UNIQUE
     public static Entry unique_ocean_ring = add(Identifier.of(MOD_ID, "unique_ocean_ring"), Rarity.RARE, true, new ItemConfig.Item(
             List.of(
                     new ItemConfig.AttributeModifier(MoreSpellSchools.WATER.id, tier_3_spell_multiplier, EntityAttributeModifier.Operation.ADD_MULTIPLIED_BASE),
@@ -393,7 +389,6 @@ public class AdditionalJewelryItems {
             final String QUEN_INTENSITY = "witcher_rpg:quen_intensity";
             final String AARD_INTENSITY = "witcher_rpg:aard_intensity";
 
-            //WITCHER-RELATED STUFF
             add(Identifier.of(AdditionalJewelry.MOD_ID,"silver_sapphire_ring"),Rarity.UNCOMMON, new ItemConfig.Item(
                     List.of(
                             new ItemConfig.AttributeModifier(ADRENALINE, tier_1_multiplier  ,EntityAttributeModifier.Operation.ADD_MULTIPLIED_BASE),
