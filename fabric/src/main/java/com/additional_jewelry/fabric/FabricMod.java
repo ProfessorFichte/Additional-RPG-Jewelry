@@ -7,6 +7,7 @@ import net.additional_jewelry.items.AdditionalJewelryItems;
 import net.additional_jewelry.items.Group;
 import net.additional_jewelry.village.VillagerTrades;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.event.registry.RegistryEntryAddedCallback;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper;
 import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
@@ -15,7 +16,9 @@ import net.fabricmc.loader.api.FabricLoader;
 import net.jewelry.items.Gems;
 import net.jewelry.items.JewelryItem;
 import net.jewelry.village.JewelryVillagers;
+import net.minecraft.registry.Registries;
 import net.minecraft.util.Identifier;
+import net.minecraft.village.VillagerProfession;
 
 public final class FabricMod implements ModInitializer {
     @Override
@@ -43,12 +46,18 @@ public final class FabricMod implements ModInitializer {
     }
 
     private static void registerVillagers() {
-        var jewelerProfession = JewelryVillagers.JEWELER_PROFESSION;
-        if (jewelerProfession == null) {
-            return;
-        }
+        var jeweler = Identifier.of("jewelry", JewelryVillagers.JEWELER);
+        Registries.VILLAGER_PROFESSION.getOrEmpty(jeweler).ifPresentOrElse(FabricMod::addJewelerTrades, () ->
+                RegistryEntryAddedCallback.event(Registries.VILLAGER_PROFESSION).register((rawId, id, profession) -> {
+                    if (id.equals(jeweler)) {
+                        addJewelerTrades(profession);
+                    }
+                }));
+    }
+
+    private static void addJewelerTrades(VillagerProfession profession) {
         VillagerTrades.createTrades().forEach((tier, factories) ->
-                TradeOfferHelper.registerVillagerOffers(jewelerProfession, tier, list -> list.addAll(factories)));
+                TradeOfferHelper.registerVillagerOffers(profession, tier, list -> list.addAll(factories)));
     }
 
     private static void registerBuiltinResourcePack() {

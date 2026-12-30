@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Fixed the German, Spanish, French, Russian and Ukrainian translations not being loaded
 - Fixed the smelting recipes of the Witcher Compat Jewelry being loaded without the Witcher mod
 - The gems now also show up in the Additional Jewelry creative tab on Fabric
+- Fabric: the Jeweler always sells the additional jewelry. Nothing of it showed up when this mod loaded before Jewelry
 
 ## [2.4.0+1.21.1]
 
